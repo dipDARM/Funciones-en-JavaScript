@@ -1,17 +1,14 @@
 <h1>Revisa la consola del navegador</h1>
 <script>
 function contarVocales(texto) {
-    // Convertir a minúsculas
+    
     texto = texto.toLowerCase();
 
-    // Contador
     let contador = 0;
 
-    // Recorrer el texto
     for (let i = 0; i < texto.length; i++) {
         let letra = texto[i];
 
-        // Verificar si es vocal
         if (
             letra === 'a' ||
             letra === 'e' ||
@@ -23,11 +20,9 @@ function contarVocales(texto) {
         }
     }
 
-    // Retornar resultado
     return `La palabra tiene ${contador} vocales`;
 }
 
-// Ejemplos
 console.log(contarVocales("Hola Mundo")); 
 console.log(contarVocales("JavaScript")); 
 console.log(contarVocales("aeiou AEIOU")); 
