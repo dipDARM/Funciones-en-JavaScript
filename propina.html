@@ -1,0 +1,20 @@
+<h1>Revisa la consola del navegador</h1>
+<script>
+function calcularPropina(cuenta, porcentaje) {
+
+    if (porcentaje < 0) {
+        return "Porcentaje inválido";
+    }
+
+    let propina = cuenta * (porcentaje / 100);
+
+    let total = cuenta + propina;
+
+    return `Propina: $${propina} | Total a pagar: $${total}`;
+}
+
+// Ejemplos de uso
+console.log(calcularPropina(50000, 10)); 
+console.log(calcularPropina(80000, 15)); 
+console.log(calcularPropina(60000, -5)); 
+</script>

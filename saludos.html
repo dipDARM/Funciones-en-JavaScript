@@ -1,0 +1,22 @@
+<h1>Revisa la consola del navegador</h1>
+<script>
+function saludar(nombre, momento) {
+  let saludo;
+
+  if (momento === "mañana") {
+    saludo = "¡Buenos días, " + nombre + "!";
+  } else if (momento === "tarde") {
+    saludo = "¡Buenas tardes, " + nombre + "!";
+  } else if (momento === "noche") {
+    saludo = "¡Buenas noches, " + nombre + "!";
+  } else {
+    saludo = "¡Hola, " + nombre + "!"; 
+  }
+
+  return saludo;
+}
+
+console.log(saludar("Sergio", "mañana")); 
+console.log(saludar("Sarai", "tarde"));   
+console.log(saludar("Diego", "noche"));
+</script>
